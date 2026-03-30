@@ -1,0 +1,41 @@
+2
+1
+1
+Kopi Arabika
+25000
+15
+1
+Kopi Robusta
+20000
+20
+1
+Cappuccino
+22000
+10
+2
+5
+2
+1
+Budi Santoso
+B001
+Jl. Merdeka 10
+1
+Siti Nurhaliza
+S001
+Jl. Ahmad Yani 5
+5
+3
+3
+1
+1
+1
+2
+2
+1
+1
+2
+3
+3
+2
+2
+4
